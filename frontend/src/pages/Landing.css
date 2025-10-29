@@ -1,0 +1,140 @@
+/* .landing-container {
+  max-width: 800px;
+  margin: 100px auto;
+  text-align: center;
+  padding: 40px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px blue;
+}
+
+.landing-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.landing-container p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #666;
+}
+
+.auth-links {
+  margin-bottom: 20px;
+}
+
+.auth-button {
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 0 10px;
+  background-color: #28a745;
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.auth-button:hover {
+  background-color: #218838;
+}
+
+.start-button {
+  display: inline-block;
+  padding: 15px 30px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.start-button:hover {
+  background-color: #0056b3;
+} */
+/* Background image and improved layout for landing page */
+.landing-container {
+  /* Replace the URL below with a local image if you prefer:
+     url('/images/job-bg.jpg')  (place file in public/images/) */
+  background-image: url('https://images.unsplash.com/photo-1522199710521-72d69614c702?auto=format&fit=crop&w=1740&q=80');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 48px 20px;
+  position: relative;
+  color: #fff;
+  text-align: center;
+}
+
+/* dark overlay for readability */
+.landing-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 0;
+}
+
+/* keep content above overlay */
+.landing-container > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* typography and buttons */
+.landing-container h1 {
+  margin: 0 0 8px;
+  font-size: 2.25rem;
+  letter-spacing: -0.5px;
+}
+
+.landing-container p {
+  margin: 0 0 20px;
+  max-width: 680px;
+  color: rgba(255,255,255,0.92);
+  font-size: 1.05rem;
+}
+
+.auth-links {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.auth-button, .start-button {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* primary / secondary styles */
+.auth-button {
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.14);
+}
+
+.start-button {
+  background: #00bcd4;
+  color: #002b2f;
+  margin-top: 6px;
+}
+
+/* responsive tweaks */
+@media (max-width: 520px) {
+  .landing-container h1 { font-size: 1.6rem; }
+  .landing-container p { font-size: 0.95rem; padding: 0 8px; }
+  .auth-links { gap: 8px; }
+}
